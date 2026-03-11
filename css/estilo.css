@@ -1,0 +1,170 @@
+
+body{
+    background-color: rgb(145, 134, 216);
+}
+.padre{
+    background-color: rgb(209, 124, 209);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(7,1fr);
+    grid-template-areas: "caja1 caja1 caja1"
+                         "caja2 caja3 caja4"
+                           "caja5 caja5 caja6"
+                           "caja5 caja5 caja7"
+                           "caja5 caja5 caja8"
+                           "caja9 caja10 caja11"
+                           "caja9 caja12 caja11";
+}
+.caja1{
+    background-color: rgb(190, 113, 113);
+    grid-area: caja1;
+}
+.caja2{
+    background-color: rgb(130, 130, 206);
+    grid-area: caja2;
+}
+.caja3{
+    background-color: rgb(146, 207, 146);
+    grid-area: caja3;
+}
+.caja4{
+    background-color: rgb(231, 231, 139);
+    grid-area: caja4;
+}
+.caja5{
+    background-color: rgb(214, 169, 85);
+    grid-area: caja5;
+}
+.caja6{
+    background-color: rgb(48, 23, 53);
+    grid-area: caja6;
+}
+.caja7{
+    background-color: rgb(230, 222, 150);
+    grid-area: caja7;
+}
+.caja8{
+    background-color: rgb(154, 139, 219);
+    grid-area: caja8;
+}
+.caja9{
+    background-color: rgb(51, 78, 50);
+    grid-area: caja9;
+}
+.caja10{
+    background-color: rgb(3, 32, 41);
+    grid-area: caja10;
+}
+.caja11{
+    background-color: rgb(230, 163, 207);
+    grid-area: caja11;
+}
+.caja12{
+    background-color: rgb(14, 85, 133);
+    grid-area: caja12;
+}
+osito{
+display:grid;
+
+grid-template-columns: 90px 90px 90px;
+grid-template-rows: 90px 90px 90px;
+
+grid-template-areas:
+"oreja1 cabeza oreja2"
+"ojo1 cabeza ojo2"
+"pata1 nariz pata3";
+
+justify-content:center;
+align-content:center;
+gap:10px;
+}
+
+.oreja1{
+grid-area: oreja1;
+background:#f3e4e4;
+width:70px;
+height:70px;
+border-radius:50%;
+justify-self:center;
+align-self:end;
+}
+
+.oreja2{
+grid-area: oreja2;
+background:#f3e4e4;
+width:70px;
+height:70px;
+border-radius:50%;
+justify-self:center;
+align-self:end;
+}
+
+.cabeza{
+grid-area:cabeza;
+background:#40d6c7;
+width:90px;
+height:90px;
+border-radius:50%;
+justify-self:center;
+align-self:center;
+}
+
+.ojo1{
+grid-area:ojo1;
+background:black;
+width:12px;
+height:12px;
+border-radius:50%;
+justify-self:center;
+align-self:center;
+}
+
+.ojo2{
+grid-area:ojo2;
+background:black;
+width:12px;
+height:12px;
+border-radius:50%;
+justify-self:center;
+align-self:center;
+}
+.hocico{
+grid-area:nariz;
+background:white;
+width:30px;
+height:15px;
+border-radius:10px;
+justify-self:center;
+align-self:start;
+}
+
+.pata1{
+grid-area:pata1;
+background:#9ae6a1;
+width:70px;
+height:70px;
+border-radius:50%;
+justify-self:center;
+align-self:start;
+}
+
+.pata2{
+grid-area:pata2;
+background:#9ae6a1;
+width:70px;
+height:70px;
+border-radius:50%;
+justify-self:center;
+align-self:start;
+}
+
+.pata3{
+grid-area:pata3;
+background:#9ae6a1;
+width:70px;
+height:70px;
+border-radius:50%;
+justify-self:center;
+align-self:start;
+}
